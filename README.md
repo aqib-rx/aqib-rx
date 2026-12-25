@@ -13,4 +13,4 @@ I take features from idea to release: technical design and specs, planning and t
 
 #### Links
 
-[Website and case studies](https://www.muhammadaqib.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-aqib-awan/) · [Personal GitHub: @aqib-io](https://github.com/aqib-io)
+[Website and case studies](https://www.muhammadaqib.com) · [Book a call](https://www.muhammadaqib.com/book-a-call) · [LinkedIn](https://www.linkedin.com/in/muhammad-aqib-awan/) · [Personal GitHub: @aqib-io](https://github.com/aqib-io)
