@@ -5,7 +5,7 @@ Lead Engineer at [Revnix](https://revnix.com/). This is my work account: everyth
 #### What I work on at Revnix
 
 - **[Nextly](https://github.com/nextlyhq/nextly)**: an open-source CMS for Next.js with a visual page builder. I helped plan it from the start, and I'm one of its top three contributors, with 340+ merged pull requests. We built the websites of two John Deere dealers in the US on it, 21st Century Equipment and 4Rivers Equipment, each in 2 to 4 weeks.
-- **Rext**: an AI writing platform for SEO teams. It researches Google results, writes the article, checks the facts, and waits for an editor before anything is published. It cut article creation time by about 80%. The code is private, so [read how we built it](https://www.muhammadaqib.com/work/rext).
+- **[Rext](https://rext.ai/)**: an AI writing platform for SEO teams. It researches Google results, writes the article, checks the facts, and waits for an editor before anything is published. It cut article creation time by about 80%. The code is private, so [read how we built it](https://www.muhammadaqib.com/work/rext).
 
 #### How I work
 
